@@ -15,3 +15,11 @@ PHP 8.1+ и MySQL, ООП, MVC без сторонних пакетов. Сущ�
 ## Проверка ошибок
 
 `/debug/error` (деление на ноль) и `/debug/notice` (несуществующий индекс): пользователь не видит деталей, stack trace пишется в `logs/error.log`.
+
+## API
+
+Токен задаётся в `config/app.php` (`API_TOKEN`). Без токена - 401, методом POST - 405.
+
+```
+curl -H "Authorization: Bearer api-secret-token-2026" https://ВАШ_ДОМЕН/api/clients?status=active
+```

@@ -52,6 +52,13 @@ $router->add('POST', '/client/edit/(\d+)',      'Client',     'update');
 $router->add('GET',  '/membership/list',        'Membership', 'list');
 $router->add('POST', '/membership/create',      'Membership', 'create');
 
+// REST API (JSON)
+$router->add('GET',  '/api/clients',            'Api',        'clients');
+$router->add('GET',  '/api/clients/(\d+)',      'Api',        'client');
+$router->add('GET',  '/api/memberships',        'Api',        'memberships');
+$router->add('POST', '/api/clients',            'Api',        'clients');     // вернёт 405
+$router->add('POST', '/api/memberships',        'Api',        'memberships'); // вернёт 405
+
 // Демонстрация перехвата ошибок (logs/error.log)
 $router->add('GET',  '/debug/error',            'Debug',      'error');
 $router->add('GET',  '/debug/notice',           'Debug',      'notice');

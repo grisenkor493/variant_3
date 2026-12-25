@@ -1,0 +1,20 @@
+# Конфигурация с паролями
+config/db.php
+
+# Логи
+logs/*.log
+!logs/.gitkeep
+
+# Загрузки
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

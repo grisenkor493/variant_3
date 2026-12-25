@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Передаём заголовок Authorization в PHP (нужно для API на FPM/CGI-хостингах)
+RewriteCond %{HTTP:Authorization} ^(.+)$
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Всё, что не файл и не папка, - во front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

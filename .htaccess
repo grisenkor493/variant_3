@@ -1,0 +1,10 @@
+# Корневой .htaccess: проект целиком лежит в public_html, точка входа - public/index.php
+RewriteEngine On
+
+# Закрываем служебные папки и файлы
+RewriteRule ^(app|config|logs|sql|views|uploads|\.git)(/|$) - [F,L]
+RewriteRule ^(sql_dump\.sql|README\.md|LICENSE|\.gitignore)$ - [F,L]
+
+# Всё остальное отдаём из public/
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ public/$1 [L]

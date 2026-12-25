@@ -1,0 +1,18 @@
+.filters { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; background: #f4f6f9; padding: 12px; border-radius: 6px; margin-bottom: 10px; }
+.filters > div { min-width: 160px; }
+.filters .check label { font-weight: normal; margin-top: 0; padding-bottom: 8px; }
+.filters .check input { width: auto; margin-right: 6px; }
+.btn-gray { background: #95a5a6; } .btn-gray:hover { background: #7f8c8d; }
+.btn-small { padding: 4px 10px; font-size: 13px; }
+.card-form { max-width: 560px; }
+.form-actions { margin-top: 16px; display: flex; gap: 8px; }
+.field-error { color: #c0392b; font-size: 13px; margin-top: 3px; }
+.recent { margin: 12px 0 0; font-size: 14px; color: #666; } .recent a { margin-right: 10px; }
+form.inline { display: inline; } form.inline input { width: auto; }
+.actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 14px 0; }
+.star { background: none; border: none; font-size: 22px; cursor: pointer; color: #bbb; } .star.on, .star:hover { color: #f39c12; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 13px; color: white; background: #7f8c8d; }
+.b-green { background: #27ae60; } .b-orange { background: #e67e22; } .b-red { background: #c0392b; } .b-blue { background: #2980b9; }
+td.narrow { width: 40px; text-align: center; }
+h2 { margin-bottom: 14px; } h3 { margin: 22px 0 8px; }
+@media (max-width: 700px) { table { display: block; overflow-x: auto; } }
